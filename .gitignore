@@ -1,0 +1,102 @@
+# ============================================================
+# Environment files / local variables
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+
+# ============================================================
+# Secrets
+# Never commit real Kubernetes secrets or credentials
+# ============================================================
+
+secrets/
+**/secrets/
+
+secret.yaml
+secrets.yaml
+*-secret.yaml
+*-secrets.yaml
+
+# Allow deliberately sanitized examples
+!*.example.yaml
+!*.example.yml
+
+
+# ============================================================
+# Kubernetes credentials / kubeconfigs
+# ============================================================
+
+kubeconfig
+kubeconfig.*
+*.kubeconfig
+
+admin.conf
+super-admin.conf
+
+.kube/
+**/.kube/
+
+
+# ============================================================
+# Kubernetes PKI / private keys / certificates
+# ============================================================
+
+pki/
+**/pki/
+
+*.key
+*.pem
+*.p12
+*.pfx
+*.csr
+*.crt
+
+
+# ============================================================
+# Bootstrap / join credentials
+# ============================================================
+
+join-command.txt
+join-command-*.txt
+kubeadm-join.txt
+kubeadm-join-*.txt
+
+
+# ============================================================
+# Private / environment-specific documentation
+# ============================================================
+
+*-private.md
+private/
+**/private/
+
+
+# ============================================================
+# Generated / temporary files
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*.backup
+
+*.log
+*.log.*
+
+
+# ============================================================
+# Editor / OS junk
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+*.swp
+*.swo
+*~
+
+.idea/
+.vscode/
